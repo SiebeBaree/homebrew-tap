@@ -1,6 +1,6 @@
 cask "notchlet" do
-  version "0.7.1"
-  sha256 "6b55af5215a103d0aecde5ebd777ce6c2092e4822ac0701c4c5a7907286666df"
+  version "0.8.0"
+  sha256 "7887bdbc19374d4d430d99293e38cbc5c6d3d264b8571b44a9582f24379affe4"
 
   url "https://github.com/SiebeBaree/Notchlet/releases/download/v#{version}/Notchlet-#{version}.dmg"
   name "Notchlet"
