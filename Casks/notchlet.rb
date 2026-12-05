@@ -1,6 +1,6 @@
 cask "notchlet" do
-  version "0.8.1"
-  sha256 "8228501ae37bfefd653b48bcc1fcf9ec33b51aef04b873a15c11245ab902e58d"
+  version "0.8.2"
+  sha256 "f8b001ff7aa002941af2f589343541d7a4a20075086c3a3f2ff99839d3c5d66f"
 
   url "https://github.com/SiebeBaree/Notchlet/releases/download/v#{version}/Notchlet-#{version}.dmg"
   name "Notchlet"
@@ -34,3 +34,4 @@ cask "notchlet" do
     "~/Library/Preferences/be.baree.Notchlet.plist",
   ]
 end
+
